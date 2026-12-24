@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10101a">
+  <title>CyberLab — Security Training</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: #f4f1ff;
+      background: radial-gradient(ellipse at 15% 10%, #392568 0, transparent 42%),
+                  radial-gradient(ellipse at 90% 85%, #153b52 0, transparent 38%), #0b0b12;
+      display: grid; place-items: center; padding: 24px;
+    }
+    main {
+      width: min(760px, 100%); padding: clamp(28px, 6vw, 56px);
+      border: 1px solid #ffffff20; border-radius: 24px;
+      background: #171622cc; box-shadow: 0 24px 90px #0008;
+    }
+    .tag { color: #c2a8ff; letter-spacing: .16em; font-size: .75rem; font-weight: 700; }
+    h1 { font-size: clamp(2.5rem, 8vw, 5rem); line-height: .98; margin: 18px 0; }
+    p { color: #bcb8cb; line-height: 1.7; }
+    .status { display: inline-flex; gap: 9px; align-items: center; color: #a8f0cb; font-size: .9rem; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #54d99a; box-shadow: 0 0 14px #54d99a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 30px; }
+    .item { border: 1px solid #ffffff18; background: #ffffff08; border-radius: 14px; padding: 16px; }
+    .item strong { display: block; margin-bottom: 7px; }
+    .item span { color: #aaa5bb; font-size: .88rem; line-height: 1.5; }
+    footer { margin-top: 30px; font-size: .8rem; color: #827d91; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">RED TEAM / BLUE TEAM · TRAINING ENVIRONMENT</div>
+    <h1>Cyber<span style="color:#b99aff">Lab</span></h1>
+    <p>Un laboratorio controlado para aprender cómo funcionan las aplicaciones web, identificar errores y fortalecer sus defensas.</p>
+    <div class="status"><span class="dot"></span> Aplicación local en funcionamiento</div>
+    <section class="grid" aria-label="Temas de aprendizaje">
+      <div class="item"><strong>01 · Reconocimiento</strong><span>Conoce las rutas y componentes de nuestra propia aplicación.</span></div>
+      <div class="item"><strong>02 · Pruebas</strong><span>Estudia ejemplos aislados con datos completamente ficticios.</span></div>
+      <div class="item"><strong>03 · Defensa</strong><span>Corrige los fallos y vuelve a probar las protecciones.</span></div>
+    </section>
+    <footer>CyberLab · Solo para prácticas autorizadas en localhost.</footer>
+  </main>
+</body>
+</html>
